@@ -1,0 +1,31 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+carla_env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# CARLA (don't upload CARLA itself)
+CARLA_*/
+*.egg
+
+# Logs and temp files
+*.log
+logs/
+temp/
